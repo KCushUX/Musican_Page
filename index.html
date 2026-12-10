@@ -130,7 +130,12 @@
 
   /* ---------- hero ---------- */
   .hero{
-    min-height:100vh;display:flex;flex-direction:column;justify-content:center;
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items: center;
+    text-align: center;
     padding-top:140px;
   }
   .hero h1{
@@ -219,7 +224,9 @@
 
   /* ---------- services ---------- */
   .services{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;}
-  @media (max-width:820px){.services{grid-template-columns:1fr;}}
+  @media (max-width:820px)
+  
+  {.services{grid-template-columns:1fr;}}
   .services .imgph{--ar:4/3;}
   .services h2{font-size:clamp(30px,5vw,44px);line-height:1.15;margin-bottom:8px;}
   .services .get-touch{font-family:var(--serif);font-style:italic;color:var(--gold);font-size:22px;margin-bottom:22px;}
@@ -273,7 +280,7 @@
 
   <!-- HERO -->
   <section class="hero wrap">
-    <h1 class="fade-up in">KWAY<br>CUSH</h1>
+    <h1 class="fade-up in">KWAY CUSH</h1>
     <p class="tagline fade-up in">M.C. &middot; Writer &middot; Producer &middot; Creative</p>
     <a class="btn solid fade-up in" href="https://docs.google.com/forms/d/e/1FAIpQLSe2zYdMQuecdEuR1-dVQA3kReYwB3PJaF7_kDKel4YaZc7g0A/viewform" target="_blank" rel="noopener">Contact</a>
     <div class="social-row fade-up in">
